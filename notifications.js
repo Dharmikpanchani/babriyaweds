@@ -18,7 +18,7 @@
   };
 
   const FIREBASE_VAPID_KEY =
-    'BFEDUTTU5412Gd8FJbRQ06AbK9iB_6I0E5cgP5rz4cK5DNxU-fAs1nwyEMzp8ufv4Y863MN7sjUwPBzE_JQQQU0';
+    'BOrmN5meAKtk-hz66Ey644vEpP0akJJ85pTRq-BV11EYrk_8ET3naUtW8M2dmUdQeMUXuZMAMdxPCUnZRkootcU';
 
   function getDaysLeft() {
     const now = new Date();
