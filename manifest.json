@@ -1,0 +1,37 @@
+{
+  "name": "॥ શુભ લગ્ન નિમંત્રણ ॥ નિશા & ધાર્મિક • ધ્રુવિકા & આકાશ",
+  "short_name": "બાબરીયા પરિવાર",
+  "description": "બાબરીયા પરિવાર શુભ વિવાહ નિમંત્રણ પત્રિકા • ૨૯ જાન્યુઆરી ૨૦૨૭",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#4a021e",
+  "theme_color": "#4a021e",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
