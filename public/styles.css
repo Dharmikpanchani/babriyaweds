@@ -302,16 +302,17 @@ body::before {
 
 .royale-couple__name {
   font-family: var(--font-names);
-  font-size: min(13cqw, 64px);
+  font-size: clamp(22px, 7.6cqw, 40px);
   font-style: italic;
   font-weight: 600;
-  line-height: 1;
+  line-height: 1.15;
+  white-space: nowrap;
 }
 
 .royale-couple__amp {
-  margin-block: -0.5cqw;
+  margin-block: 0.4cqw;
   font-family: var(--font-names);
-  font-size: min(8.5cqw, 42px);
+  font-size: clamp(18px, 5.5cqw, 28px);
   font-style: italic;
   font-weight: 500;
   line-height: 1;
@@ -328,11 +329,11 @@ body::before {
   }
 
   .royale-couple__name {
-    font-size: clamp(56px, 6cqw, 96px);
+    font-size: clamp(32px, 5.8cqw, 54px);
   }
 
   .royale-couple__amp {
-    font-size: clamp(34px, 3.4cqw, 54px);
+    font-size: clamp(24px, 3.6cqw, 36px);
   }
 }
 
@@ -349,12 +350,18 @@ body::before {
     flex-direction: row;
     align-items: baseline;
     justify-content: center;
-    gap: clamp(10px, 2cqw, 28px);
+    padding-inline: 4cqw;
+    gap: clamp(10px, 1.8cqw, 24px);
     top: 23.6%;
     transform: translateY(-50%);
   }
 
+  .royale-couple__name {
+    font-size: clamp(22px, 3.1cqw, 52px);
+  }
+
   .royale-couple__amp {
+    font-size: clamp(18px, 2.2cqw, 34px);
     margin-block: 0;
   }
 }
