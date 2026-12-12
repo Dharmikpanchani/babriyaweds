@@ -42,7 +42,7 @@ export async function POST(req: NextRequest) {
       subject: `લગ્ન આમંત્રણ OK કન્ફર્મેશન — ${name} (બાબરીયા પરિવાર)`,
       title: 'બાબરીયા પરિવાર શુભ વિવાહ - OK કન્ફર્મેશન',
       address: 'બાબરીયા પરિવાર રોયલ વેડિંગ (Babariya Royal Wedding)',
-      event: 'ચિ. નિશા - ધાર્મિક & ચિ. ધ્રુવિકા - આકાશ શુભ વિવાહ પ્રસંગ',
+      event: 'ચિ. નિશા - ચિ. ધાર્મિક & ચિ. ધ્રુવિકા - આકાશ શુભ વિવાહ પ્રસંગ',
     };
 
     // 1. Try sending via EmailJS

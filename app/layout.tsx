@@ -34,7 +34,7 @@ const tiroDevanagari = Tiro_Devanagari_Sanskrit({
 export const metadata: Metadata = {
   metadataBase: new URL("https://dharmikpanchani.github.io/babriyaweds/"),
   title: {
-    default: "॥ શુભ લગ્ન નિમંત્રણ ॥ નિશા & ધાર્મિક • ધ્રુવિકા & આકાશ | બાબરીયા પરિવાર",
+    default: "॥ શુભ લગ્ન નિમંત્રણ ॥ ચિ. નિશા & ચિ. ધાર્મિક • ચિ. ધ્રુવિકા & ચિ. આકાશ | બાબરીયા પરિવાર",
     template: "%s | બાબરીયા પરિવાર",
   },
   description:
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "॥ શુભ લગ્ન નિમંત્રણ ॥ નિશા & ધાર્મિક • ધ્રુવિકા & આકાશ | બાબરીયા પરિવાર",
+    title: "॥ શુભ લગ્ન નિમંત્રણ ॥ ચિ. નિશા & ચિ. ધાર્મિક • ચિ. ધ્રુવિકા & ચિ. આકાશ | બાબરીયા પરિવાર",
     description:
       "॥ શ્રી ગણેશાય નમઃ ॥ ૨૯ જાન્યુઆરી ૨૦૨૭ ના શુભ અવસરે આપશ્રીને સહકુટુંબ પધારવા અમારું હાર્દિક અને ભાવભર્યું નિમંત્રણ છે. • બાબરીયા પરિવાર, શેડુભાર",
     url: "https://dharmikpanchani.github.io/babriyaweds/",
@@ -99,7 +99,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "॥ શુભ લગ્ન નિમંત્રણ ॥ નિશા & ધાર્મિક • ધ્રુવિકા & આકાશ | બાબરીયા પરિવાર",
+    title: "॥ શુભ લગ્ન નિમંત્રણ ॥ ચિ. નિશા & ચિ. ધાર્મિક • ચિ. ધ્રુવિકા & ચિ. આકાશ | બાબરીયા પરિવાર",
     description:
       "શ્રી ગણેશાય નમઃ । અમારા આંગણે રૂડા અવસરના વધામણાં છે. ૨૯ જાન્યુઆરી ૨૦૨૭ - બાબરીયા પરિવાર, શેડુભાર.",
     images: ["https://dharmikpanchani.github.io/babriyaweds/media/og_logo.png"],
