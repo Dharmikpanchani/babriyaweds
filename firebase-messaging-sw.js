@@ -3,13 +3,14 @@ importScripts('https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js'
 importScripts('https://www.gstatic.com/firebasejs/9.23.0/firebase-messaging-compat.js');
 
 firebase.initializeApp({
-  apiKey: "AIzaSyAQ0CsjlAg00rTnqKQROZAadsI5OwVUUpo",
-  authDomain: "vidyasetu-f9452.firebaseapp.com",
-  projectId: "vidyasetu-f9452",
-  storageBucket: "vidyasetu-f9452.firebasestorage.app",
-  messagingSenderId: "1092468646860",
-  appId: "1:1092468646860:web:57a46c0237d378505ab369",
-  measurementId: "G-98MS8VTVMX"
+  apiKey: "AIzaSyB0KuXKqSoPoKra5wwKR4JXlnbAXOlu_gI",
+  authDomain: "reactform-31997.firebaseapp.com",
+  databaseURL: "https://reactform-31997-default-rtdb.firebaseio.com",
+  projectId: "reactform-31997",
+  storageBucket: "reactform-31997.firebasestorage.app",
+  messagingSenderId: "150237419144",
+  appId: "1:150237419144:web:0601ed8d57cbf16c9b713d",
+  measurementId: "G-NRZ5NEM19L"
 });
 
 const messaging = firebase.messaging();
