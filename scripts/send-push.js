@@ -198,7 +198,7 @@ async function main() {
         title: title,
         body: bodyText,
         daysLeft: String(daysLeft),
-        url: 'https://babriyaweds.vercel.app/'
+        url: 'https://dharmikpanchani.github.io/babriyaweds/'
       },
       android: {
         priority: 'high',
@@ -224,15 +224,15 @@ async function main() {
         notification: {
           title: title,
           body: bodyText,
-          icon: 'https://babriyaweds.vercel.app/icon-192.png',
-          badge: 'https://babriyaweds.vercel.app/badge-96.png',
+          icon: 'https://dharmikpanchani.github.io/babriyaweds/icon-192.png',
+          badge: 'https://dharmikpanchani.github.io/babriyaweds/badge-96.png',
           vibrate: [200, 100, 200],
           tag: 'wedding-countdown',
           renotify: true,
           requireInteraction: true
         },
         fcmOptions: {
-          link: 'https://babriyaweds.vercel.app/'
+          link: 'https://dharmikpanchani.github.io/babriyaweds/'
         }
       },
       tokens: batch

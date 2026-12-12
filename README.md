@@ -2,7 +2,7 @@
 
 Royal Gujarati Wedding Invitation Website for **Nisha & Dharmik** and **Dhruvika & Akash** (Babariya Family, Shedubhar).
 
-🔗 **Live Link:** [https://babriyaweds.vercel.app/](https://babriyaweds.vercel.app/)
+🔗 **Live Link:** [https://dharmikpanchani.github.io/babriyaweds/](https://dharmikpanchani.github.io/babriyaweds/)
 
 ## ✦ Key Features
 - 🌸 **Royal Palace Theme:** Animated flower shower (ગુલાબ અને ગલગોટાની પુષ્પવૃષ્ટિ) & gold confetti.

@@ -32,7 +32,7 @@ const tiroDevanagari = Tiro_Devanagari_Sanskrit({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://babriyaweds.vercel.app"),
+  metadataBase: new URL("https://dharmikpanchani.github.io/babriyaweds/"),
   title: {
     default: "॥ શુભ લગ્ન નિમંત્રણ ॥ નિશા & ધાર્મિક • ધ્રુવિકા & આકાશ | બાબરીયા પરિવાર",
     template: "%s | બાબરીયા પરિવાર",
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     "Shahi Patra",
     "Shubh Vivaah Babariya",
   ],
-  authors: [{ name: "બાબરીયા પરિવાર", url: "https://babriyaweds.vercel.app" }],
+  authors: [{ name: "બાબરીયા પરિવાર", url: "https://dharmikpanchani.github.io/babriyaweds/" }],
   creator: "બાબરીયા પરિવાર",
   publisher: "બાબરીયા પરિવાર",
   applicationName: "બાબરીયા પરિવાર શુભ વિવાહ નિમંત્રણ",
@@ -84,13 +84,13 @@ export const metadata: Metadata = {
     title: "॥ શુભ લગ્ન નિમંત્રણ ॥ નિશા & ધાર્મિક • ધ્રુવિકા & આકાશ | બાબરીયા પરિવાર",
     description:
       "॥ શ્રી ગણેશાય નમઃ ॥ ૨૯ જાન્યુઆરી ૨૦૨૭ ના શુભ અવસરે આપશ્રીને સહકુટુંબ પધારવા અમારું હાર્દિક અને ભાવભર્યું નિમંત્રણ છે. • બાબરીયા પરિવાર, શેડુભાર",
-    url: "https://babriyaweds.vercel.app",
+    url: "https://dharmikpanchani.github.io/babriyaweds/",
     siteName: "બાબરીયા પરિવાર શુભ વિવાહ નિમંત્રણ",
     locale: "gu_IN",
     type: "website",
     images: [
       {
-        url: "/media/og_logo.png",
+        url: "https://dharmikpanchani.github.io/babriyaweds/media/og_logo.png",
         width: 512,
         height: 512,
         alt: "શ્રી ગણેશાય નમઃ • બાબરીયા પરિવાર શુભ લગ્ન નિમંત્રણ લોગો",
@@ -102,7 +102,7 @@ export const metadata: Metadata = {
     title: "॥ શુભ લગ્ન નિમંત્રણ ॥ નિશા & ધાર્મિક • ધ્રુવિકા & આકાશ | બાબરીયા પરિવાર",
     description:
       "શ્રી ગણેશાય નમઃ । અમારા આંગણે રૂડા અવસરના વધામણાં છે. ૨૯ જાન્યુઆરી ૨૦૨૭ - બાબરીયા પરિવાર, શેડુભાર.",
-    images: ["/media/og_logo.png"],
+    images: ["https://dharmikpanchani.github.io/babriyaweds/media/og_logo.png"],
     creator: "@BabariyaWedding",
   },
   category: "Wedding & Celebration",
@@ -119,8 +119,8 @@ export default function RootLayout({
     "@graph": [
       {
         "@type": "WebSite",
-        "@id": "https://babriyaweds.vercel.app/#website",
-        "url": "https://babriyaweds.vercel.app",
+        "@id": "https://dharmikpanchani.github.io/babriyaweds/#website",
+        "url": "https://dharmikpanchani.github.io/babriyaweds/",
         "name": "બાબરીયા પરિવાર શુભ વિવાહ",
         "alternateName": [
           "Babariya Wedding",
@@ -134,12 +134,12 @@ export default function RootLayout({
         "publisher": {
           "@type": "Organization",
           "name": "બાબરીયા પરિવાર",
-          "url": "https://babriyaweds.vercel.app"
+          "url": "https://dharmikpanchani.github.io/babriyaweds/"
         }
       },
       {
         "@type": "Event",
-        "@id": "https://babriyaweds.vercel.app/#wedding-event",
+        "@id": "https://dharmikpanchani.github.io/babriyaweds/#wedding-event",
         "name": "શુભ વિવાહ - ચિ. નિશા & ચિ. ધાર્મિક • ચિ. ધ્રુવિકા & ચિ. આકાશ",
         "alternateName": "Babariya Royale Wedding",
         "description": "બાબરીયા પરિવાર દ્વારા આયોજિત ચિ. નિશા - ચિ. ધાર્મિક તથા ચિ. ધ્રુવિકા - ચિ. આકાશ નો શુભ વિવાહ મહોત્સવ.",
@@ -161,7 +161,7 @@ export default function RootLayout({
         "organizer": {
           "@type": "Organization",
           "name": "બાબરીયા પરિવાર",
-          "url": "https://babriyaweds.vercel.app"
+          "url": "https://dharmikpanchani.github.io/babriyaweds/"
         },
         "performer": [
           {
@@ -182,18 +182,18 @@ export default function RootLayout({
           }
         ],
         "image": [
-          "https://babriyaweds.vercel.app/media/mandap_dusk.webp"
+          "https://dharmikpanchani.github.io/babriyaweds/media/mandap_dusk.webp"
         ]
       },
       {
         "@type": "BreadcrumbList",
-        "@id": "https://babriyaweds.vercel.app/#breadcrumb",
+        "@id": "https://dharmikpanchani.github.io/babriyaweds/#breadcrumb",
         "itemListElement": [
           {
             "@type": "ListItem",
             "position": 1,
             "name": "Babariya Wedding",
-            "item": "https://babriyaweds.vercel.app"
+            "item": "https://dharmikpanchani.github.io/babriyaweds/"
           }
         ]
       }
