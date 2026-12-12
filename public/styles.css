@@ -5416,7 +5416,15 @@ body::before {
   flex: 1;
 }
 
+.royale-shloka-br {
+  display: none;
+}
+
 @media (max-width: 860px) {
+  .royale-shloka-br {
+    display: block;
+  }
+
   .royale-header-blessing {
     flex-wrap: wrap;
     justify-content: space-between;
