@@ -660,6 +660,10 @@ body::before {
 }
 
 /* Closing groups & subheadings inside scrolls */
+.royale-closing-group[hidden] {
+  display: none;
+}
+
 .royale-closing-group {
   width: 100%;
   text-align: center;
@@ -823,6 +827,10 @@ body::before {
 /* 55% of the sheet's width, as in the design (65% of the 84% the side
    padding leaves). Set further off the writing than the sheet's own 1.4em
    gap, so it reads as the close of the card rather than one more line. */
+.royale-scroll__divider[hidden] {
+  display: none;
+}
+
 .royale-scroll__divider {
   display: block;
   width: 65%;
@@ -5048,6 +5056,10 @@ body::before {
 
 #balcony-rsvp {
   display: none !important;
+}
+
+.royale-wishes[hidden] {
+  display: none;
 }
 
 .royale-wishes {
