@@ -5493,9 +5493,9 @@ body::before {
 /* Ensure Gujarati text scales with proper line heights across all devices */
 .royale-card__note,
 .royale-card__mantra,
-.royale-patrika-card__note,
-.royale-patrika-card__mantra,
-.royale-patrika-card__shloka,
+.royale-patrika__note,
+.royale-patrika__mantra,
+.royale-patrika__shloka,
 .royale-scroll__name,
 .royale-scroll__elder,
 .ryc-card__name,
@@ -5505,120 +5505,61 @@ body::before {
   font-family: "Noto Serif Gujarati", "Tiro Devanagari Sanskrit", serif;
 }
 
-/* Inline Patrika Invitation Card (shown above the family scroll card) */
-.royale-patrika-card {
-  position: relative;
-  isolation: isolate;
-  box-sizing: border-box;
-  width: min(max(var(--scroll-w), 580px), 92vw);
-  max-width: 100%;
-  padding: clamp(28px, 4.5vw, 48px) clamp(26px, 4.5vw, 52px);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  color: var(--royale-ink);
-  background:
-    linear-gradient(to right, #800033 var(--scroll-border-w), transparent var(--scroll-border-w), transparent calc(100% - var(--scroll-border-w)), #800033 calc(100% - var(--scroll-border-w))),
-    radial-gradient(ellipse 75% 65% at 50% 50%, #fdf5e7 0%, #fae7cc 100%);
-  border-top: 3px solid #800033;
-  border-bottom: 3px solid #800033;
-  box-shadow:
-    inset 0 0 28px rgba(140, 90, 44, 0.14),
-    0 calc(var(--roll-h) * 0.25) calc(var(--roll-h) * 0.45) rgba(62, 8, 35, 0.22),
-    0 calc(var(--roll-h) * 0.7) calc(var(--roll-h) * 1.1) rgba(62, 8, 35, 0.18);
-  overflow: hidden;
-}
-
-.royale-patrika-card::after {
-  --tile: var(--scroll-border-w) calc(var(--scroll-border-w) * 18.0385 / 20.0386);
-  content: "";
-  position: absolute;
-  inset: 0;
-  background:
-    var(--border) left top / var(--tile) repeat-y,
-    var(--border) right top / var(--tile) repeat-y;
-  pointer-events: none;
-  z-index: 1;
-}
-
-.royale-patrika-card__motif {
-  position: absolute;
-  z-index: 0;
-  inset: 0 var(--scroll-border-w);
-  background-color: var(--royale-ink);
-  opacity: 0.085;
-  -webkit-mask: url("media/motif_tile.svg") repeat;
-  mask: url("media/motif_tile.svg") repeat;
-  -webkit-mask-size: 110px 106px;
-  mask-size: 110px 106px;
-  pointer-events: none;
-}
-
-.royale-patrika-card__symbol {
-  position: relative;
-  z-index: 2;
+/* Inline Patrika Invitation Scroll (unrolls above the family scroll card) */
+.royale-patrika__symbol {
   display: block;
-  width: clamp(50px, 7vw, 68px);
-  height: clamp(50px, 7vw, 68px);
-  margin: 0 auto clamp(8px, 1.2vw, 12px);
-  background-color: #5a0927;
+  width: clamp(46px, 6.5vw, 64px);
+  height: clamp(46px, 6.5vw, 64px);
+  margin: 0 auto -4px;
+  background-color: #ffd978;
   -webkit-mask: url("media/ganesha.svg") center / contain no-repeat;
   mask: url("media/ganesha.svg") center / contain no-repeat;
+  filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.55));
 }
 
-.royale-patrika-card__mantra {
-  position: relative;
-  z-index: 2;
+.royale-patrika__mantra {
   margin: 0;
-  font-size: clamp(18px, 2.3vw, 24px);
+  font-size: clamp(17px, 2.3vw, 23px);
   font-weight: 700;
   line-height: 1.45;
-  color: #5a0927;
+  color: #ffd978;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
 }
 
-.royale-patrika-card__shloka {
+.royale-patrika__shloka {
   display: block;
   margin-top: 4px;
-  font-size: clamp(11px, 1.25vw, 14px);
+  font-size: clamp(11px, 1.3vw, 14px);
   font-weight: 600;
-  color: var(--royale-maroon);
-  letter-spacing: 0.02em;
+  color: #fcebc2;
+  letter-spacing: 0.03em;
 }
 
-.royale-patrika-card__guest[hidden] {
+.royale-patrika__guest[hidden] {
   display: none;
 }
 
-.royale-patrika-card__guest {
-  position: relative;
-  z-index: 2;
-  margin: 10px 0 0;
-  font-size: clamp(16px, 2vw, 22px);
+.royale-patrika__guest {
+  margin: 0;
+  font-size: clamp(16px, 2vw, 21px);
   font-weight: 600;
-  color: #5a0927;
+  color: #ffd978;
 }
 
-.royale-patrika-card__note {
-  position: relative;
-  z-index: 2;
-  max-width: 540px;
-  margin: clamp(12px, 1.8vw, 18px) 0 0;
-  font-size: clamp(12.5px, 1.35vw, 15.5px);
+.royale-patrika__note {
+  max-width: 520px;
+  margin: 0;
+  font-size: clamp(12px, 1.4vw, 15px);
   font-weight: 500;
   line-height: 1.65;
-  color: #6b3c1b;
+  color: #fcebc2;
   white-space: pre-line;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
 }
 
 @media (max-width: 699px) {
-  .royale-patrika-card {
-    width: 92vw;
-    padding: 24px 24px 26px;
-  }
-
-  .royale-patrika-card__note {
-    font-size: clamp(11.5px, 3.1vw, 13.5px);
+  .royale-patrika__note {
+    font-size: clamp(11.5px, 3vw, 13.5px);
     line-height: 1.55;
   }
 }
