@@ -232,7 +232,7 @@
       residence: 'રસનાળ નિવાસી',
     },
     brideFamily: {
-      enabled: true,
+      enabled: false,
       name: 'ચિ.\u00A0નિશા & ચિ.\u00A0ધ્રુવિકા',
       relLabel: 'સુપુત્રીઓ',
       parentA: 'અ.સૌ. મનિષાબેન પ્રવિણભાઈ બાબરીયા',
