@@ -3711,7 +3711,7 @@ body::before {
   .royale-card__symbol {
     width: clamp(115px, 32vw, 170px) !important;
     height: clamp(115px, 32vw, 170px) !important;
-    margin: auto auto clamp(10px, 2vh, 18px) !important;
+    margin: 0 auto clamp(14px, 2.5vh, 24px) !important;
     transform: translateZ(0);
     -webkit-transform: translateZ(0);
   }
@@ -3775,7 +3775,7 @@ body::before {
   .royale-card__symbol {
     width: clamp(120px, 25vh, 185px) !important;
     height: clamp(120px, 25vh, 185px) !important;
-    margin: auto auto clamp(10px, 2.2vh, 20px) !important;
+    margin: 0 auto clamp(14px, 2.5vh, 24px) !important;
   }
 
   .royale-card__mantra {
@@ -3877,7 +3877,7 @@ body::before {
   width: clamp(125px, 22vw, 185px);
   height: clamp(125px, 22vw, 185px);
   aspect-ratio: 1 / 1;
-  margin: auto auto clamp(12px, 2.2vh, 22px);
+  margin: 0 auto clamp(16px, 2.8vh, 26px);
   mask: none !important;
   -webkit-mask: none !important;
   mask-image: none !important;
