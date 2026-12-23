@@ -159,12 +159,16 @@
 
   function renderGateCard() {
     renderInvocation();
+    const inv = $('ryInvocation');
+    if (inv && !edit) inv.hidden = true;
     const guest = $('ryGuestGreeting');
     if (guest) {
       guest.innerHTML = guestHtml();
-      guest.hidden = guest.innerHTML === '';
+      guest.hidden = true;
     }
-    editable($('ryIntroNote'), 'introNote', cfg.introNote, { multiline: true, placeholder: 'નિમંત્રણ સંદેશ…' });
+    const introEl = $('ryIntroNote');
+    editable(introEl, 'introNote', cfg.introNote, { multiline: true, placeholder: 'નિમંત્રણ સંદેશ…' });
+    if (introEl && !edit) introEl.hidden = true;
 
     const patrikaGuest = $('ryPatrikaGuest');
     if (patrikaGuest) {
