@@ -292,18 +292,27 @@
   function onArrivedAtButton(targetX, targetY) {
     if (opened) return;
     char.classList.remove('is-walking');
-    if (bubbleText) bubbleText.textContent = 'સંગીત સાથે પત્રિકા ખોલો! 🎵👇';
+    char.classList.add('is-tapping');
+    if (bubbleText) bubbleText.textContent = 'પત્રિકા ખુલી રહી છે... ✨';
     cue.classList.add('is-inviting');
+
+    // Automatically tap and open the gate right after Gudiya reaches the button
+    clearAutoOpenTimer();
+    autoOpenTimer = window.setTimeout(function () {
+      if (!opened && !root.classList.contains('is-open')) {
+        handleDirectOpen();
+      }
+    }, 450);
   }
 
-  // Auto-open the gate after 1 minute if the user has not tapped/opened it yet
+  // Fallback auto-open in case walking animation is throttled (e.g. background tab)
   function scheduleAutoOpen() {
     clearAutoOpenTimer();
     autoOpenTimer = window.setTimeout(function () {
       if (!opened && !root.classList.contains('is-open')) {
         handleDirectOpen();
       }
-    }, 60000);
+    }, 6000);
   }
 
   // Handle mobile screen orientation change or resize
