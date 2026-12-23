@@ -165,6 +165,16 @@
       guest.hidden = guest.innerHTML === '';
     }
     editable($('ryIntroNote'), 'introNote', cfg.introNote, { multiline: true, placeholder: 'નિમંત્રણ સંદેશ…' });
+
+    const patrikaGuest = $('ryPatrikaGuest');
+    if (patrikaGuest) {
+      patrikaGuest.innerHTML = guestHtml();
+      patrikaGuest.hidden = patrikaGuest.innerHTML === '';
+    }
+    const patrikaNote = $('ryPatrikaNote');
+    if (patrikaNote && cfg.introNote) {
+      patrikaNote.textContent = cfg.introNote;
+    }
   }
 
   // ---- The family scrolls ------------------------------------------------

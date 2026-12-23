@@ -144,6 +144,9 @@
   // The heading over the ceremony cards, which rise on their own.
   reveal('.ryc-title', { y: 32 });
 
+  // The inline invitation letter above the family scroll.
+  reveal('#ryPatrikaCard', { y: 24 });
+
   // The closing garden: the board on its easel comes up out of it. The
   // picture behind it is left still - it is the section's whole height, so
   // moving it would open a strip of bare paper at one end or the other - and
