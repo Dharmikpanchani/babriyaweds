@@ -130,7 +130,8 @@
 
     const mantra = $('ryInvocation');
     if (mantra) {
-      mantra.innerHTML = '॥ શ્રી ગણેશાય નમઃ ॥<br><span class="royale-card__shloka">॥ જય શ્રી સ્વામિનારાયણ ॥ • ॥ જય શ્રી ગેલ માતાજી ॥</span>';
+      mantra.textContent = '॥ શ્રી ગણેશાય નમઃ ॥';
+      mantra.hidden = false;
     }
 
     // One button opens the tradition/script/symbol picker (editor.js).
@@ -159,8 +160,6 @@
 
   function renderGateCard() {
     renderInvocation();
-    const inv = $('ryInvocation');
-    if (inv && !edit) inv.hidden = true;
     const guest = $('ryGuestGreeting');
     if (guest) {
       guest.innerHTML = guestHtml();
